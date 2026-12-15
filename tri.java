@@ -265,7 +265,7 @@ class sub5
             }
             if(sum < min)
             {
-            {
+                {
                     min = sum;
                 }
             }
